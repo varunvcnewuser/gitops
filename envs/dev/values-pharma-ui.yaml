@@ -2,7 +2,7 @@ replicaCount: 1
 fullnameOverride: pharma-ui
 image:
   repository: varun121996/pharma-ui
-  tag: sha-3ec754d
+  tag: sha-28f6469
   pullPolicy: Always
 service:
   type: ClusterIP
