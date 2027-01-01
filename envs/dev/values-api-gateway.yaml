@@ -1,7 +1,7 @@
 replicaCount: 1
 fullnameOverride: api-gateway
 image:
-  repository: 873135413040.dkr.ecr.us-east-1.amazonaws.com/api-gateway
+  repository: varun121996/api-gateway
   tag: sha-32835e1
   pullPolicy: Always
 service:
